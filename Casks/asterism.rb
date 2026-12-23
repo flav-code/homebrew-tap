@@ -1,9 +1,9 @@
 cask "asterism" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.19"
-  sha256 arm:   "a26d920137ca26cd35a9a779ab3169ff584b0ee4afba27b76d149f4cb5217d3d",
-         intel: "e519be3cf6bb4280799f2b6127fdfac2ffbd9ab14d6080d010f6c7c5506b7199"
+  version "0.1.22"
+  sha256 arm:   "ed8024ad8b40da7dbb96f64d05862e65246e44cd89e8caf39fd7af14f189f344",
+         intel: "cc9349238d9a479755399b682055f0d1d8a4c7ddbc840cb165f398d90c1a097a"
 
   url "https://github.com/flav-code/asterism/releases/download/v#{version}/Asterism-#{version}-macos-#{arch}.dmg"
   name "Asterism"
